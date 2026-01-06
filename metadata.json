@@ -1,0 +1,8 @@
+{
+  "name": "Fencing Instant Replay",
+  "description": "A fencing replay app that replays the last 30 seconds with different speeds.  ",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
